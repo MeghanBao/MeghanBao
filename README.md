@@ -71,6 +71,6 @@ LLM • RAG • Local AI Systems • Automation • System Design
 
 ## 📫 Connect
 
-📍 Munich
+📍 Muenster
 📫 Open to meaningful tech  
 💬 Open an issue to connect.
